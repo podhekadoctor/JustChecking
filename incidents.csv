@@ -1,0 +1,13 @@
+incident_id,timestamp,zone,category,severity_score,lat,lon,status
+INC001,2026-12-18 23:15:00,Rohini,Theft,6,28.7041,77.1025,Open
+INC002,18/12/2026 02:30,rohini ,THEFT,8,28.7050,77.1030,open
+INC003,2026-12-18 14:10:00,Dwarka,Traffic,2,28.5921,77.0460,Closed
+INC004,2026-12-19 01:45:00, ,Assault,9,28.6139,77.2090,Open
+INC005,2026-12-19 03:20:00,Rohini,Cyber Fraud,7,,77.1010,Pending
+INC006,2026-12-19 00:50:00,Saket,THEFT,5,28.5245,77.2066,OPEN
+INC007,2026-12-19 10:05:00,Dwarka,Theft,6,28.5910,77.0480,Closed
+INC008,2026-12-19 04:10:00,Rohini,Assault,10,28.7035,77.1040,Open
+INC009,invalid_date,Saket,Traffic,1,28.5250,77.2055,Closed
+INC010,2026-12-19 02:00:00,dwarka,THEFT,7,28.5930,77.0470,Open
+INC011,2026-12-18 22:40:00,Rohini,Theft,6,28.7045,77.1028,Pending
+INC012,2026-12-19 01:10:00,Saket,Assault,8,28.5240,77.2070,Open
